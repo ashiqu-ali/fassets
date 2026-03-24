@@ -1,0 +1,28 @@
+name: fassets
+description: Generate type-safe Dart constants from Flutter asset directories.
+version: 0.0.1
+repository: https://github.com/ashiqu-ali/fassets
+issue_tracker: https://github.com/ashiqu-ali/fassets/issues
+
+topics:
+  - code-generation
+  - assets
+  - flutter
+  - cli
+  - dart
+
+
+environment:
+  sdk: ^3.10.8
+
+dependencies:
+  args: ^2.7.0
+  yaml: ^3.1.0
+  path: ^1.9.0
+
+dev_dependencies:
+  lints: ^6.0.0
+  test: ^1.25.6
+
+executables:
+  fassets:

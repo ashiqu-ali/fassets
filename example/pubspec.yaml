@@ -1,0 +1,10 @@
+name: example_app
+version: 1.0.0
+
+environment:
+  sdk: ^3.10.8
+
+flutter:
+  assets:
+    - assets/icons/
+    - assets/png/
