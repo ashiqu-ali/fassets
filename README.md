@@ -7,8 +7,7 @@
   <a href="https://pub.dev/packages/fassets"><img src="https://img.shields.io/pub/v/fassets.svg" alt="pub.dev"></a>
   <a href="https://pub.dev/packages/fassets/score"><img src="https://img.shields.io/pub/points/fassets" alt="pub points"></a>
   <a href="https://pub.dev/packages/fassets/score"><img src="https://img.shields.io/pub/likes/fassets" alt="pub likes"></a>
-  <a href="https://github.com/ashiqu-ali/fassets/stargazers"><img src="https://img.shields.io/github/stars/ashiqu-ali/fassets?style=flat" alt="GitHub stars"></a>
-  <a href="https://github.com/ashiqu-ali/fassets/issues"><img src="https://img.shields.io/github/issues/ashiqu-ali/fassets" alt="GitHub issues"></a>
+  <a href="https://github.com/ashiqu-ali/fassets"><img src="https://img.shields.io/github/stars/ashiqu-alifassets?style=flat" alt="GitHub stars"></a>
   <a href="https://opensource.org/licenses/MIT"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="license"></a>
 </p>
 
